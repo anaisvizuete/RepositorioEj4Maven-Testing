@@ -1,3 +1,4 @@
+import java.util.ArrayList;
 import java.util.List;
 
 public class Empleado {
@@ -6,13 +7,14 @@ public class Empleado {
     private List<Fichaje> historial;
 
     public Empleado(String nombre) {
-        if(this.nombre == null || this.nombre == ""){
+        if(nombre == null || nombre == ""){
             this.nombre = "Sin nombre";
         }
         else{
             this.nombre = nombre;
         }
         estaEnEmpresa = false;
+        historial = new ArrayList<>();
     }
 
     public String getNombre() {
